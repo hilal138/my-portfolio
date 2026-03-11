@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Default Dark Mode Variables */
+  --color-main-bg: #0a0a0a;
+  --color-card-bg: #111111;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #9ca3af;
+  --color-border: #2a2a2a;
+  --color-brand: #c08457;
+  
+  /* Added a soft shadow for light mode depth */
+  --shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+  /* Animation Configurations */
+  --animate-role-change: roleChange 3s ease-in-out infinite;
+  --animate-desc-change: descChange 3s ease-in-out infinite;
+  --animate-fadeIn: fadeIn 0.8s ease-in-out;
+
+  @keyframes roleChange {
+    0%, 100% { opacity: 0; transform: translateY(10px); }
+    10%, 90% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes descChange {
+    0%, 100% { opacity: 0; }
+    10%, 90% { opacity: 1; }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+/* Updated Light Mode - Optimized for soft-white feel */
+.light {
+  --color-main-bg: #f8f9fa; /* Soft off-white to prevent glare */
+  --color-card-bg: #ffffff; /* Pure white for cards to pop slightly */
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #4b5563;
+  --color-border: #e2e8f0;
+  --shadow-card: 0 10px 15px -3px rgb(0 0 0 / 0.05);
+}
+
+body {
+  background-color: var(--color-main-bg);
+  color: var(--color-text-primary);
+  transition: background-color 0.4s ease, color 0.4s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fix for browser autofill background colors in both modes */
+input:-webkit-autofill,
+textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--color-text-primary) !important;
+  -webkit-box-shadow: 0 0 0px 1000px var(--color-main-bg) inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Custom selection color for your brand [#c08457] */
+::selection {
+  background-color: #c08457;
+  color: #000000;
+}
