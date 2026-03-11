@@ -20,7 +20,7 @@ export default function Welcome({ onFinish }) {
         </h1>
         <div className="w-20 h-[2px] bg-[#c08457] mx-auto"></div>
         <p className="text-sm uppercase tracking-[3px] text-[#c08457]">
-          Hilal Ahmad Sheikh • AMU Hackathon 2026 Winner
+          Hilal Ahmad Sheikh • Full Stack Developer
         </p>
       </div>
     </div>
