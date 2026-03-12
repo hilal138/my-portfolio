@@ -40,7 +40,7 @@ export default function Home() {
         <div className="w-20 h-[2px] bg-[#c08457] mx-auto"></div>
         <div className="flex justify-center gap-4 pt-1">
 <a 
-  href="https://drive.google.com/file/d/1UtZ_HtnzJmSMwTq0qz0leuW1dNhy2OWA/view?usp=drive_link" 
+  href="https://drive.google.com/file/d/1kQn2lx51y0uvzzNYGEgXebo8JR20qy7c/view?usp=drive_link" 
   target="_blank" 
   rel="noopener noreferrer"
 >
